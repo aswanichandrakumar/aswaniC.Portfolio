@@ -1,0 +1,29 @@
+.text-type {
+  display: inline-block;
+  position: relative;
+}
+
+.text-type__content {
+  display: inline;
+}
+
+/* Override background gradient fills on headers to let custom inline colors display */
+.text-type__content,
+.text-type__content span {
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+  -webkit-background-clip: initial !important;
+}
+
+.text-type__cursor {
+  display: inline-block;
+  font-weight: 200;
+  margin-left: 4px;
+  color: var(--accent-gold);
+  transition: opacity 0.1s ease;
+}
+
+.text-type__cursor--hidden {
+  visibility: hidden;
+  opacity: 0;
+}

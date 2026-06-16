@@ -1,0 +1,477 @@
+.achievements-section-modern {
+    position: relative;
+    overflow: hidden;
+    padding: 6rem 0 !important;
+    background-image: 
+        linear-gradient(to right, rgba(6, 7, 10, 0.95) 0%, rgba(6, 7, 10, 0.8) 50%, rgba(6, 7, 10, 0.4) 100%),
+        url('/images/award-bg.webp') !important;
+    background-size: cover !important;
+    background-position: center center !important;
+}
+
+/* HTML5 Particles Canvas */
+.hall-particles-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.65;
+}
+
+/* Faint Parallax Chess Pieces in background */
+.parallax-chess-piece-hall {
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
+    color: var(--accent-gold);
+    transition: transform 0.2s ease-out;
+}
+
+.hall-queen {
+    width: 240px;
+    height: 280px;
+    bottom: 5%;
+    left: -50px;
+    opacity: 0.015;
+    filter: blur(1.5px);
+}
+
+.hall-knight {
+    width: 220px;
+    height: 260px;
+    top: 20%;
+    left: 8%;
+    opacity: 0.012;
+    filter: blur(1px);
+}
+
+
+
+/* Local Chess Grid overlay to limit it only to the section */
+.chessboard-grid-depth {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: 
+      linear-gradient(rgba(204, 164, 59, 0.01) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(204, 164, 59, 0.01) 1px, transparent 1px);
+    background-size: 80px 80px;
+    z-index: 1;
+    opacity: 0.5;
+    display: block !important;
+}
+
+/* Header Centered Layout */
+.achievements-header-centered {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 5;
+    margin-bottom: 2rem !important;
+    width: 100%;
+}
+
+.achievements-badge-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 0.8rem !important;
+}
+
+.achieve-badge-line {
+    flex-grow: 1;
+    height: 1px;
+    background: rgba(204, 164, 59, 0.35);
+}
+
+.achieve-badge-inner {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.achieve-badge-text {
+    font-size: 0.85rem;
+    letter-spacing: 0.45em;
+    font-weight: 700;
+    color: var(--accent-gold);
+    font-family: var(--font-heading);
+}
+
+.achievements-main-title {
+    font-size: 2.6rem !important;
+    margin: 0.4rem 0 !important;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    font-family: var(--font-heading) !important;
+}
+
+.achievements-main-title span {
+    color: inherit;
+    background: none;
+    -webkit-background-clip: initial;
+    -webkit-text-fill-color: initial;
+}
+
+.achievements-subtitle-lead {
+    font-size: 0.8rem !important;
+    color: var(--text-muted);
+    max-width: 450px;
+    line-height: 1.35;
+    margin-bottom: 0.5rem !important;
+}
+
+.achieve-decor-divider {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    width: 120px;
+    margin-bottom: 1.2rem !important;
+}
+
+.achieve-decor-line {
+    flex-grow: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent-gold-dark), transparent);
+}
+
+.achieve-pawn-decor {
+    color: var(--accent-gold);
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+/* Stats Row */
+.achievements-counters-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.8rem !important;
+    width: 100%;
+    max-width: 800px;
+}
+
+.achieve-stat-card {
+    background: rgba(10, 12, 18, 0.65);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(204, 164, 59, 0.18);
+    border-radius: var(--radius-md);
+    will-change: transform;
+    padding: 1rem 0.8rem !important;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: var(--transition);
+}
+
+.achieve-stat-card:hover {
+    transform: translateY(-3px);
+    background: rgba(14, 17, 24, 0.8);
+    border-color: rgba(204, 164, 59, 0.4);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5), var(--shadow-gold-glow);
+}
+
+.achieve-stat-icon-wrapper {
+    background: rgba(204, 164, 59, 0.05);
+    border: 1px solid rgba(204, 164, 59, 0.2);
+    width: 38px !important;
+    height: 38px !important;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-gold-light);
+    flex-shrink: 0;
+}
+
+.achieve-stat-icon-wrapper svg {
+    width: 18px !important;
+    height: 18px !important;
+}
+
+.achieve-stat-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.achieve-number-row {
+    display: flex;
+    align-items: baseline;
+    color: var(--accent-gold-light);
+}
+
+.achieve-stat-number {
+    font-size: 1.5rem !important;
+    font-weight: 800;
+    line-height: 1;
+    text-shadow: 0 0 10px rgba(204, 164, 59, 0.2);
+}
+
+.achieve-stat-suffix {
+    font-size: 1rem !important;
+    font-weight: 700;
+    margin-left: 1px;
+}
+
+.achieve-stat-label {
+    font-size: 0.58rem !important;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 0.2rem;
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+/* Recognitions Row Divider */
+.my-recognitions-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem !important;
+    margin-bottom: 1.5rem !important;
+    position: relative;
+    z-index: 5;
+}
+
+.divider-trim {
+    flex-grow: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(204, 164, 59, 0.25), transparent);
+}
+
+.divider-label {
+    font-size: 0.75rem !important;
+    color: var(--accent-gold-light);
+    letter-spacing: 0.25em;
+    font-weight: 700;
+}
+
+/* 4-Column Grid for Recognitions Cards */
+.recognitions-grid-modern {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem !important;
+    position: relative;
+    z-index: 5;
+    margin-bottom: 2rem !important;
+}
+
+.recognition-card {
+    background-color: rgba(10, 12, 18, 0.72);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(204, 164, 59, 0.18);
+    border-radius: var(--radius-md);
+    will-change: transform;
+    padding: 1.2rem 1rem !important;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    transform-style: preserve-3d;
+}
+
+.recognition-card:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7), 0 0 15px rgba(204, 164, 59, 0.15);
+    background-color: rgba(14, 17, 24, 0.85);
+    border-color: var(--accent-theme);
+}
+
+/* Circle Icon badge */
+.recognition-icon-circle {
+    width: 36px !important;
+    height: 36px !important;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.8rem !important;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: var(--transition);
+}
+
+.recognition-icon-circle svg {
+    width: 16px !important;
+    height: 16px !important;
+}
+
+.recognition-card:hover .recognition-icon-circle {
+    transform: scale(1.1) rotate(6deg) translateZ(10px);
+    border-color: var(--accent-theme);
+    box-shadow: 0 0 10px var(--accent-theme);
+}
+
+.recognition-texts {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.recognition-title {
+    font-family: var(--font-heading);
+    font-size: 0.85rem !important;
+    font-weight: 700;
+    margin-bottom: 0.25rem !important;
+    letter-spacing: 0.02em;
+}
+
+.recognition-subtitle {
+    font-size: 0.72rem !important;
+    color: var(--text-main);
+    font-weight: 600;
+    margin-bottom: 0.4rem !important;
+}
+
+.recognition-desc {
+    color: var(--text-muted);
+    font-size: 0.68rem !important;
+    line-height: 1.35 !important;
+    margin-bottom: 0.8rem !important;
+}
+
+/* Date calendar badge */
+.recognition-date-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem !important;
+    font-size: 0.6rem !important;
+    color: var(--accent-gold-light);
+    border: 1px solid rgba(204, 164, 59, 0.25);
+    background-color: rgba(204, 164, 59, 0.04);
+    padding: 0.2rem 0.5rem !important;
+    border-radius: var(--radius-sm);
+    margin-top: auto;
+}
+
+.calendar-icon {
+    opacity: 0.8;
+}
+
+/* Bottom Quote Banner */
+.achievements-quote-footer {
+    background: rgba(10, 12, 18, 0.72);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(204, 164, 59, 0.18);
+    border-radius: var(--radius-md);
+    will-change: transform;
+    padding: 1.2rem 2rem !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    z-index: 5;
+}
+
+.achieve-quote-symbol {
+    color: var(--accent-gold);
+    font-family: var(--font-heading);
+    font-size: 2rem !important;
+    line-height: 1;
+    height: 0.6rem !important;
+    margin-right: 0.8rem !important;
+    opacity: 0.35;
+    flex-shrink: 0;
+}
+
+.achieve-quote-paragraph {
+    font-size: 0.82rem !important;
+    color: var(--text-main);
+    line-height: 1.4 !important;
+    font-style: italic;
+    font-family: var(--font-sans);
+    max-width: 680px;
+    z-index: 2;
+}
+
+.highlight-strategy {
+    color: var(--accent-gold);
+    font-weight: 600;
+}
+
+.highlight-excellence {
+    color: var(--accent-gold-light);
+    font-weight: 600;
+}
+
+.achieve-knight-watermark {
+    position: absolute;
+    bottom: -8px;
+    right: 20px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.achieve-knight-watermark svg {
+    width: 45px !important;
+    height: 52px !important;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1200px) {
+    .recognitions-grid-modern {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.8rem !important;
+    }
+
+
+}
+
+@media (max-width: 900px) {
+    .achievements-badge-row {
+        justify-content: center;
+    }
+
+    .achievements-main-title {
+        font-size: 2.1rem !important;
+    }
+
+    .achievements-counters-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+
+}
+
+@media (max-width: 768px) {
+    .achievements-section-modern {
+        padding: 3rem 0 !important;
+    }
+
+    .achievements-counters-grid {
+        grid-template-columns: 1fr;
+        max-width: 280px;
+    }
+
+    .recognitions-grid-modern {
+        grid-template-columns: 1fr;
+    }
+
+    .achievements-quote-footer {
+        padding: 1.2rem 1rem !important;
+    }
+
+    .achieve-quote-paragraph {
+        font-size: 0.78rem !important;
+    }
+
+    .parallax-chess-piece-hall {
+        display: none; /* Hide background illustrations on mobile to optimize loading speed */
+    }
+}
